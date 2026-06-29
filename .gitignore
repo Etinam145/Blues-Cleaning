@@ -1,0 +1,8 @@
+.git
+.agents
+docs
+previews
+.opencode
+*.md
+/reference_image.jpg
+opencode.json
