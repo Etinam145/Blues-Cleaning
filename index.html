@@ -34,10 +34,10 @@
   <div class="hero-content">
     <h1>Professional Home Cleaning in Uyo — Done Right, Every Time.</h1>
     <p class="hero-sub">We help busy people keep their homes clean, fresh, and stress-free — without lifting a finger.</p>
-    <div class="trust-strip">
-      <span>⭐ Trusted by 100+ homes</span>
-      <span>✅ Background-checked cleaners</span>
-      <span>🕒 On-time or we make it right</span>
+    <div class="trust-badges">
+      <span class="trust-badge">⭐ 4.9 Rating</span>
+      <span class="trust-badge">🏠 100+ Homes</span>
+      <span class="trust-badge">✅ Insured</span>
     </div>
     <a href="https://wa.me/2349129354688" target="_blank" rel="noopener" class="btn-cta">
       <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
@@ -47,8 +47,24 @@
   </div>
 </section>
 
+<!-- STATS BAR -->
+<section class="stats-bar" data-animate>
+  <div class="stat">
+    <span class="stat-num" data-target="100">0</span><span class="stat-plus">+</span>
+    <span class="stat-label">Homes Cleaned</span>
+  </div>
+  <div class="stat">
+    <span class="stat-num" data-target="4.9" data-decimal="true">0</span>
+    <span class="stat-label">Customer Rating</span>
+  </div>
+  <div class="stat">
+    <span class="stat-num" data-target="100">0</span><span class="stat-plus">%</span>
+    <span class="stat-label">Satisfaction Rate</span>
+  </div>
+</section>
+
 <!-- 2. PROBLEM → SOLUTION -->
-<section class="problem-solution" id="problem">
+<section class="problem-solution" id="problem" data-animate>
   <div class="ps-content">
     <h2>Tired of Coming Home to a Mess?</h2>
     <ul class="ps-pain">
@@ -62,7 +78,7 @@
 </section>
 
 <!-- 3. SERVICES -->
-<section class="services" id="services">
+<section class="services" id="services" data-animate>
   <div class="section-header">
     <h2>Our Services</h2>
     <p>Pick the service that fits your needs</p>
@@ -102,37 +118,47 @@
 </section>
 
 <!-- 4. WHY CHOOSE US -->
-<section class="why" id="why">
+<section class="why" id="why" data-animate>
   <div class="section-header">
     <h2>Why People Trust Blue's Cleaning</h2>
   </div>
   <div class="why-grid">
     <div class="why-item">
-      <div class="why-check">✓</div>
+      <div class="why-icon">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+      </div>
       <div>
         <h4>We show up on time — or your next cleaning is discounted</h4>
       </div>
     </div>
     <div class="why-item">
-      <div class="why-check">✓</div>
+      <div class="why-icon">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/></svg>
+      </div>
       <div>
         <h4>Same cleaner for consistency and trust</h4>
       </div>
     </div>
     <div class="why-item">
-      <div class="why-check">✓</div>
+      <div class="why-icon">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5"/></svg>
+      </div>
       <div>
         <h4>We bring all cleaning supplies</h4>
       </div>
     </div>
     <div class="why-item">
-      <div class="why-check">✓</div>
+      <div class="why-icon">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z"/></svg>
+      </div>
       <div>
         <h4>Easy booking via WhatsApp</h4>
       </div>
     </div>
     <div class="why-item">
-      <div class="why-check">✓</div>
+      <div class="why-icon">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+      </div>
       <div>
         <h4>Satisfaction guaranteed or we fix it</h4>
       </div>
@@ -141,7 +167,7 @@
 </section>
 
 <!-- 5. HOW IT WORKS -->
-<section class="how" id="how">
+<section class="how" id="how" data-animate>
   <div class="section-header">
     <h2>How It Works</h2>
     <p>Three simple steps to a cleaner home</p>
@@ -166,42 +192,60 @@
 </section>
 
 <!-- 6. TESTIMONIALS -->
-<section class="testimonials" id="reviews">
+<section class="testimonials" id="reviews" data-animate>
   <div class="section-header">
     <h2>What Clients Say</h2>
   </div>
   <div class="testimonials-grid">
     <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
       <p>"I used to stress about cleaning after work, but now I come home to a spotless house. It's honestly a relief."</p>
       <div class="testimonial-author">
-        <strong>Sarah</strong> · Uyo
+        <div class="avatar" style="background: linear-gradient(135deg, #0D6E3F, #1a9e5a);">S</div>
+        <div>
+          <strong>Sarah</strong>
+          <span>Uyo</span>
+        </div>
       </div>
     </div>
     <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
       <p>"Professional, punctual, and thorough. I've recommended them to all my friends. The best cleaning service in Uyo!"</p>
       <div class="testimonial-author">
-        <strong>Emem</strong> · Akwa Ibom
+        <div class="avatar" style="background: linear-gradient(135deg, #D4A054, #e8b86a);">E</div>
+        <div>
+          <strong>Emem</strong>
+          <span>Akwa Ibom</span>
+        </div>
       </div>
     </div>
     <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
       <p>"They treat my home like their own. Every corner is spotless. I don't worry about cleaning anymore."</p>
       <div class="testimonial-author">
-        <strong>Adanna</strong> · Uyo
+        <div class="avatar" style="background: linear-gradient(135deg, #5A6E80, #7B8FA1);">A</div>
+        <div>
+          <strong>Adanna</strong>
+          <span>Uyo</span>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- 7. RISK REVERSAL -->
-<section class="risk-reversal">
+<section class="risk-reversal" data-animate>
   <div class="rr-content">
+    <div class="rr-badge">
+      <svg width="48" height="48" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+    </div>
     <h2>Your Satisfaction Comes First</h2>
     <p>If you're not happy with any part of the cleaning, we'll come back and fix it — no questions asked.</p>
   </div>
 </section>
 
 <!-- 8. FINAL CTA -->
-<section class="final-cta" id="cta-final">
+<section class="final-cta" id="cta-final" data-animate>
   <h2>Ready for a Clean, Stress-Free Home?</h2>
   <p>Book your cleaning in minutes and let us handle the rest.</p>
   <a href="https://wa.me/2349129354688" target="_blank" rel="noopener" class="btn-cta">

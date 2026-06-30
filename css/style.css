@@ -729,3 +729,217 @@ footer {
   section { padding: 4rem 2rem; }
   .section-header { margin-bottom: 2.5rem; }
 }
+
+/* ── TRUST BADGES (Hero) ── */
+.trust-badges {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.trust-badge {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: #fff;
+  padding: 0.35rem 0.75rem;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+/* ── STATS BAR ── */
+.stats-bar {
+  background: var(--gray-900);
+  padding: 2rem 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  text-align: center;
+}
+
+.stat-num {
+  font-family: 'Libre Baskerville', serif;
+  font-size: clamp(1.5rem, 5vw, 2.2rem);
+  font-weight: 700;
+  color: #fff;
+  display: inline;
+}
+
+.stat-plus {
+  font-family: 'Libre Baskerville', serif;
+  font-size: clamp(1.2rem, 4vw, 1.6rem);
+  font-weight: 700;
+  color: var(--green);
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.72rem;
+  color: rgba(255,255,255,0.6);
+  margin-top: 0.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ── TESTIMONIAL STARS ── */
+.testimonial-stars {
+  color: #F59E0B;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+}
+
+/* ── TESTIMONIAL AVATARS ── */
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.8rem;
+  font-family: 'Outfit', sans-serif;
+  flex-shrink: 0;
+}
+
+.testimonial-author strong {
+  display: block;
+  color: var(--gray-900);
+}
+
+.testimonial-author span {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--gray-500);
+}
+
+/* ── RISK REVERSAL BADGE ── */
+.rr-badge {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--green);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  box-shadow: 0 4px 20px rgba(13,110,63,0.25);
+}
+
+/* ── WHY CHOOSE US ICONS ── */
+.why-icon {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  border-radius: 10px;
+  background: var(--green-light);
+  color: var(--green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.why-item h4 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--gray-700);
+}
+
+/* ── SERVICE CARD ACCENTS ── */
+.service-card {
+  overflow: hidden;
+  position: relative;
+}
+
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--green), var(--green-light));
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.service-card:hover::before {
+  opacity: 1;
+}
+
+/* ── HOW IT WORKS CONNECTOR ── */
+.steps {
+  position: relative;
+}
+
+@media (min-width: 480px) {
+  .steps::before {
+    content: '';
+    position: absolute;
+    top: 22px;
+    left: calc(16.67% + 22px);
+    right: calc(16.67% + 22px);
+    height: 2px;
+    background: var(--green-light);
+    z-index: 0;
+  }
+}
+
+/* ── SCROLL ANIMATIONS ── */
+[data-animate] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+[data-animate].visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* stagger children */
+[data-animate].visible .why-item,
+[data-animate].visible .step,
+[data-animate].visible .testimonial-card,
+[data-animate].visible .service-card {
+  opacity: 0;
+  animation: fadeUp 0.5s ease forwards;
+}
+
+[data-animate].visible .why-item:nth-child(1),
+[data-animate].visible .step:nth-child(1),
+[data-animate].visible .testimonial-card:nth-child(1),
+[data-animate].visible .service-card:nth-child(1) { animation-delay: 0.1s; }
+
+[data-animate].visible .why-item:nth-child(2),
+[data-animate].visible .step:nth-child(2),
+[data-animate].visible .testimonial-card:nth-child(2),
+[data-animate].visible .service-card:nth-child(2) { animation-delay: 0.2s; }
+
+[data-animate].visible .why-item:nth-child(3),
+[data-animate].visible .step:nth-child(3),
+[data-animate].visible .testimonial-card:nth-child(3),
+[data-animate].visible .service-card:nth-child(3) { animation-delay: 0.3s; }
+
+[data-animate].visible .why-item:nth-child(4) { animation-delay: 0.4s; }
+[data-animate].visible .why-item:nth-child(5) { animation-delay: 0.5s; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
